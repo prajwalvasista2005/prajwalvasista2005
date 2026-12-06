@@ -32,7 +32,7 @@ A unified digital portfolio for organizing academic, professional, and learning 
 
 **Focus:** Full-stack development · Backend APIs · Database design
 
-[View Repository](https://github.com/prajwalvasista2005/Folio360_backend.git)
+[View Repository](https://github.com/tousif-p16/Folio360.git)
 
 ---
 
